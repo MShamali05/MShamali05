@@ -1,16 +1,31 @@
-## Hi there 👋
+### Hi, I'm Mohammed Shamali 👋
 
-<!--
-**MShamali05/MShamali05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Comm (Honours) Student — Business Analytics (MIS) & Supply Chain Management**  
+Asper School of Business, University of Manitoba · Winnipeg, MB, Canada  
+Bilingual: English & Arabic
 
-Here are some ideas to get you started:
+I build practical analytics dashboards, automated data pipelines, and software tools to turn messy operational data into clear decisions. Currently seeking **Summer 2027 internships** in Business Analytics, MIS, Supply Chain, or Operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Technical Toolkit
+| Area | Tools & Technologies |
+| :--- | :--- |
+| **BI & Analytics** | Microsoft Power BI, Excel (Power Query, Pivot Tables, XLOOKUP, Solver), RStudio, JMP SAS |
+| **Programming & Automation** | Python (Pandas, yfinance, Pydantic, APIs), SQL, Google Apps Script (JavaScript/JSON) |
+| **Systems & Workflow** | Git / GitHub, Relational Databases, REST Webhooks, Notion |
+
+---
+
+### Featured Projects
+- **Business Analytics Case Studies** *(Power BI, RStudio, JMP SAS)* — Applied statistical analysis and interactive BI dashboards.
+- **Money OS — Personal Finance ETL Pipeline** *(Python, Google Apps Script, REST API, iOS)* — Automated expense ingestion, regex email parsing, deduplication, and live KPI reporting.
+- **AI Market Sentiment & Paper-Trading Simulator** *(Python, yfinance, Gemini API, Pydantic)* — Real-time market data ingestion, technical indicator scoring, and risk-managed trade simulation benchmarked against SPY.
+- **Interactive 2D Game** — Custom game loop, state management, and UI logic.
+
+---
+
+### Connect
+- **Portfolio:** [View Visual Portfolio](PASTE_YOUR_NOTION_LINK_HERE)
+- **LinkedIn:** [linkedin.com/in/shamali23](https://www.linkedin.com/in/shamali23)
+- **Email:** shamali2005@outlook.com
