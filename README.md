@@ -26,6 +26,6 @@ I build practical analytics dashboards, automated data pipelines, and software t
 ---
 
 ### Connect
-- **Portfolio:** [View Visual Portfolio](PASTE_YOUR_NOTION_LINK_HERE)
+- **Portfolio:** [View Visual Portfolio](https://mshamali.notion.site/Mohammed-s-Portfolio-be8821770336825bb6e90187c544f111)
 - **LinkedIn:** [linkedin.com/in/shamali23](https://www.linkedin.com/in/shamali23)
 - **Email:** shamali2005@outlook.com
